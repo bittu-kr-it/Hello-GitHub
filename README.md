@@ -1,2 +1,2 @@
 # Hello-GitHub
-My First GitHub Repository
+Hello My name Is Bittu. This is My First GitHub Repository.
